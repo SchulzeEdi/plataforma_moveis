@@ -1,0 +1,21 @@
+{
+    "name": "Catálogo Responsivo",
+    "short_name": "Catálogo",
+    "start_url": "/index.html",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#333333",
+    "description": "Um catálogo de produtos responsivo desenvolvido para a disciplina de Desenvolvimento para Plataformas Móveis.",
+    "icons": [
+        {
+            "src": "imagens/icon-192.png",
+            "type": "image/png",
+            "sizes": "192x192"
+        },
+        {
+            "src": "imagens/icon-512.png",
+            "type": "image/png",
+            "sizes": "512x512"
+        }
+    ]
+}
